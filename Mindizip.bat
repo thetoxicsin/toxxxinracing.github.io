@@ -1,6 +1,6 @@
 # toxxxinracing.github.io
 
-#Bat program for zipping multiple files individually at the same time.
+#Bat program too zipping multiple files individually at the same time.
 
 @echo off
 echo Zipping each folder individually...
